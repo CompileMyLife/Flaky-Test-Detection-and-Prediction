@@ -1,0 +1,9 @@
+.env
+.dockerignore
+.venv
+.DS_Store
+
+# Python
+__init__.py
+__pycache__
+*.pyc
