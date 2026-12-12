@@ -1,7 +1,3 @@
 #!/usr/bin/env bash
 
 python3 app.py
-
-mkdir -p docs
-
-python3 
