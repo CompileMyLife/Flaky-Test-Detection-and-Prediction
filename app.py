@@ -158,8 +158,7 @@ def createPipeline(
         ) -> Pipeline:
 
     # increase the cost of minority class errors when class weighting is enabled
-    weighted = 'weighted'
-    balanceMethod = 'weighted'
+    weighted = balanceMethod == 'weighted'
 
     classWeight = 'balanced' if weighted else None
 
